@@ -117,7 +117,7 @@ Display Profile Preview
 
 ## Author
 
-**Divith**
+DEEPAK.M
 
 Computer Science and Engineering Student
 
@@ -125,5 +125,4 @@ Full Stack Development Intern
 
 ---
 
-**GitHub Repository:** [UserProfileCard-Generator](https://github.com/divith180308-vsb/UserProfileCard-Generator)
 
